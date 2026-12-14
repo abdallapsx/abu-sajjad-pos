@@ -1,0 +1,20 @@
+{
+  "name": "أبو سجاد للمسكوف - نظام الكاشير",
+  "short_name": "أبو سجاد",
+  "description": "نظام الكاشير وإدارة المبيعات لمطعم أبو سجاد للمسكوف",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#0a1118",
+  "theme_color": "#0a1118",
+  "categories": ["business", "food"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -2,19 +2,21 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#0a1118">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black">
-<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="أبو سجاد">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="data:image/png;base64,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">
 <title>أبو سجاد للمسكوف - نظام الكاشير</title>
 <style>
 :root{--bg:#0a1118;--panel:#101b26;--card:#162433;--card2:#1c2f42;--line:#23384d;--tx:#e9eff6;--mut:#8ea3b8;--gold:#f5a524;--gold2:#ffc75a;--sea:#14b8a6;--red:#ef4444;--green:#22c55e;--r:14px}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
-body{font-family:"Segoe UI",Tahoma,Arial,"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;background:var(--bg);color:var(--tx);overflow:hidden;user-select:none;font-size:15px}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--tx);overflow:hidden;user-select:none;font-size:15px}
 input,select,textarea,button{font:inherit;color:inherit}
 input,select,textarea{background:#0c1720;border:1px solid var(--line);border-radius:10px;padding:10px 12px;outline:none;user-select:text;width:100%;transition:border .15s}
 input:focus,select:focus,textarea:focus{border-color:var(--gold);box-shadow:0 0 0 3px #f5a52422}
@@ -248,7 +250,7 @@ a.btn{text-decoration:none;color:inherit}
 main#view{flex:1;min-height:0;height:auto}
 .login{height:100%;min-height:100%}
 
-@media (max-width:820px), (pointer:coarse) and (max-height:520px){
+@media (max-width:820px){
   body{font-size:14px}
   .top{height:auto;flex-wrap:wrap;gap:6px 8px;padding:8px 10px}
   .brand .lg{width:36px;height:36px;font-size:20px}.brand b{font-size:15px}.brand small,.clock{display:none}
@@ -286,49 +288,6 @@ main#view{flex:1;min-height:0;height:auto}
   #toasts{bottom:auto;top:10px;width:calc(100vw - 20px)}.toast{min-width:0;width:100%}
   .legend{float:none;margin-top:4px}
 }
-/* ===== v2.9: الهاتف — لمس، تمرير، أيقونات ===== */
-html{-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
-html,body{overscroll-behavior:none}
-button,.btn,.icard,.ctile,.wbtn,.qty button,nav button,.tabs button,.seg button,a,label.btn{touch-action:manipulation}
-.page,.items,.lines,.cats,.modal,.tabs,nav,.tbl,.rcwrap,.login{-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
-img{-webkit-user-drag:none}
-@media (hover:none){
-  .btn:hover{filter:none}
-  .icard:hover{transform:none;box-shadow:none;border-color:var(--line)}
-  .ctile:hover,.wbtn:hover{transform:none}
-  .qty button:hover{background:var(--card2);color:inherit}
-  nav button:not(.on):hover{background:transparent;color:var(--mut)}
-}
-@media (max-width:820px), (pointer:coarse) and (max-height:520px){
-  input,select,textarea{font-size:16px}
-  #kbT,.vk{display:none!important}
-  .top{padding:8px 10px}
-  .brand{flex:1 1 auto;min-width:0}.brand>div:last-child{min-width:0}
-  .brand b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.brand .vtag{display:none}
-  .me{margin-right:0;flex-shrink:0}.me b{display:inline-block;max-width:110px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;vertical-align:middle}
-  .me .btn{padding:8px 12px}
-  .bkst{font-size:0;gap:0;padding:9px;border-radius:50%}
-  nav:empty{display:none}
-  .cats{scroll-snap-type:x proximity}.cats .ctile{scroll-snap-align:start}
-  .items{padding-bottom:calc(90px + env(safe-area-inset-bottom,0px))}
-  .cartfab{bottom:calc(12px + env(safe-area-inset-bottom,0px))}
-  .cart{padding-bottom:env(safe-area-inset-bottom,0px)}
-  .cextra{flex-wrap:wrap}.cextra input{flex:1 1 40%;min-width:0}
-  .line{grid-template-columns:minmax(0,1fr) auto auto 32px;gap:6px}.ltot{min-width:60px}
-  .qty button{width:36px;height:36px}.line .x{width:32px;height:32px}
-  .srow input{width:150px}
-  .login{overflow-y:auto;place-items:start center;padding:24px 0}.lcard{margin:auto}
-  input[type=date]{min-height:44px;min-width:0;display:block}
-  .modal-wrap{padding:8px}.modal{max-height:calc(100vh - 16px);max-height:calc(100dvh - 16px)}
-  .page{padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}
-  .ph .btn{flex:1 1 auto}
-}
-@media (max-width:380px){
-  .items{grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}
-  .seg button{padding:6px 7px;font-size:12.5px}
-  .wlist{grid-template-columns:repeat(2,1fr)}
-  .cact{gap:6px;padding:10px}
-}
 @media print{.cartfab{display:none!important}}
 /* ===== Google / Firebase ===== */
 .gbtn{width:100%;background:#fff;color:#1f2937;border:0;padding:12px;font-size:15.5px;gap:10px}.gbtn:hover{filter:brightness(.96)}
@@ -338,6 +297,54 @@ img{-webkit-user-drag:none}
 .fbuser img{width:44px;height:44px;border-radius:50%}
 .mem{display:flex;align-items:center;gap:8px;background:#0c1720;border:1px solid var(--line);border-radius:10px;padding:6px 10px;margin-bottom:6px;font-size:14px}.mem>span:first-child{flex:1;direction:ltr;text-align:left}
 .nbadge{background:#ef4444;color:#fff;border-radius:20px;padding:0 7px;font-size:12px;font-weight:800;margin-right:4px}
+nav button i{font-style:normal}nav .ns{display:none}.instbtn{display:none!important}
+@media (max-width:820px){
+  html,body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent}
+  body{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  button,.btn,.icard,.ctile,.kbtn,a{touch-action:manipulation;-webkit-user-select:none;user-select:none}
+  input,select,textarea{font-size:16px!important}
+  .items,.cats,.page,.lines,.tabs,.modal,.rcwrap,.tbl,nav{-webkit-overflow-scrolling:touch;overscroll-behavior:contain;scroll-behavior:smooth}
+  .cats{scroll-snap-type:x proximity;scrollbar-width:none}.cats::-webkit-scrollbar{display:none}.ctile{scroll-snap-align:start}
+  ::-webkit-scrollbar{width:0;height:0}
+  /* شريط علوي مختصر + آمن مع النوتش */
+  .top{padding:calc(8px + env(safe-area-inset-top)) calc(10px + env(safe-area-inset-right)) 8px calc(10px + env(safe-area-inset-left));flex-wrap:nowrap;gap:6px}
+  .top .brand b{font-size:14.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:42vw}.vtag{display:none}
+  #bkst{display:none!important}
+  /* شريط تنقل سفلي مثل التطبيقات */
+  nav{position:fixed;left:0;right:0;bottom:0;z-index:50;display:flex;justify-content:space-around;gap:0;overflow:visible;order:0;flex:none;
+    background:rgba(13,24,34,.97);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom));box-shadow:0 -8px 24px #0008}
+  nav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 2px;border-radius:12px;background:transparent!important;font-size:11px;color:var(--mut);position:relative;transition:color .15s,transform .12s}
+  nav button i{font-size:21px;line-height:1.1;filter:grayscale(.6);transition:filter .15s,transform .15s}
+  nav button.on{color:var(--gold2)}nav button.on i{filter:none;transform:translateY(-2px) scale(1.08)}
+  nav button.on::after{content:'';position:absolute;top:-6px;width:26px;height:3px;border-radius:3px;background:var(--gold)}
+  nav button:active{transform:scale(.92)}
+  nav .nl{white-space:nowrap}nav button:has(.ns) .nl{display:none}nav .ns{display:inline}
+  nav .nbadge{position:absolute;top:0;left:calc(50% + 4px);margin:0;padding:0 5px;font-size:10px}
+  main#view{padding-bottom:calc(62px + env(safe-area-inset-bottom))}
+  .items{padding-bottom:110px}
+  .cartfab{bottom:calc(72px + env(safe-area-inset-bottom))}
+  .cart{padding-bottom:env(safe-area-inset-bottom);padding-top:env(safe-area-inset-top)}
+  .page{padding-bottom:30px}
+  /* حركات انتقال ناعمة */
+  main#view>*{animation:vin .22s ease-out}
+  @keyframes vin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .icard:active,.ctile:active,.wbtn:active,.btn:active{transform:scale(.95)}
+  .icard{transition:transform .12s ease,border-color .15s}.icard:hover{transform:none;box-shadow:none}
+  .cart{transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+  /* النوافذ تطلع من تحت (Bottom sheet) */
+  .modal-wrap{place-items:end center;backdrop-filter:none;-webkit-backdrop-filter:none;background:#000a}
+  .modal{width:100vw!important;max-width:100vw;border-radius:22px 22px 0 0;max-height:90dvh;padding:18px 16px calc(18px + env(safe-area-inset-bottom));animation:sheet .28s cubic-bezier(.2,.8,.2,1)}
+  .modal::before{content:'';display:block;width:42px;height:5px;border-radius:5px;background:#ffffff33;margin:-6px auto 12px}
+  @keyframes sheet{from{transform:translateY(100%)}to{transform:none}}
+  .badge{backdrop-filter:none}
+  #toasts{top:calc(10px + env(safe-area-inset-top))}
+  .login{padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+  body.caninstall .instbtn{display:inline-flex!important}
+  .lcard .instbtn{width:100%;margin-top:12px;background:#0c1720}
+  .tabs{scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+  .modal .srow input{min-width:0;width:auto;flex:1}.modal .srow .btn{flex-shrink:0}
+}
+@media (max-width:820px) and (display-mode:standalone){body.caninstall .instbtn{display:none!important}}
 /* ===== Toast ===== */
 #toasts{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);align-items:center;pointer-events:none;display:flex;flex-direction:column;gap:8px;z-index:99}
 .toast{background:var(--card2);border:1px solid var(--line);border-right:4px solid var(--sea);padding:12px 18px;border-radius:12px;box-shadow:0 10px 30px #0008;animation:pop .2s;font-weight:600;min-width:240px}
@@ -418,11 +425,13 @@ const dayKey=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
 const qtyTxt=l=>l.byWeight?`${r3(l.qty)} كغ`:l.qty;
 const num=v=>+String(v??'').replace(/[^0-9.]/g,'')||0; // يقبل "25,000"
 const TYPE_COL={'صالة':'#14b8a6','سفري':'#f59e0b','توصيل':'#ec4899'};
-const ROLE_COL={admin:'#a855f7',cashier:'#38bdf8'};
+const ROLE_COL={admin:'#a855f7',cashier:'#38bdf8',reports:'#14b8a6'};
+const ROLE_NAME={admin:'مدير',cashier:'كاشير',reports:'تقارير'};
+const roleOpts=r=>Object.entries(ROLE_NAME).map(([k,v])=>`<option value="${k}" ${r===k?'selected':''}>${v}</option>`).join('');
 const roleOfName=n=>{const u=S.users.find(x=>x.name===n);return u?u.role:'cashier'};
 const typeTag=t=>`<span class="tag" style="background:${(TYPE_COL[t]||'#64748b')}26;color:${TYPE_COL[t]||'#cbd5e1'};border:1px solid ${(TYPE_COL[t]||'#64748b')}66">${{صالة:'🍽️',سفري:'🛍️',توصيل:'🛵'}[t]||''} ${esc(t)}</span>`;
 const userTag=n=>`<b style="color:${ROLE_COL[roleOfName(n)]}">${esc(n)}</b>`;
-const IS_PHONE=()=>matchMedia('(max-width: 820px), (pointer: coarse) and (max-height: 520px)').matches;
+const IS_PHONE=()=>matchMedia('(max-width: 820px)').matches;
 // إعدادات تصميم الوصل (تتزامن بين الحاسبات) وإعدادات الطابعة (خاصة بكل حاسبة)
 const RC_DEF={logo:true,name:true,slogan:true,address:true,phone:true,noBox:true,date:true,time:true,cashier:true,type:true,customer:true,priceCol:true,paidChange:true,footer:true,itemCount:true,
   bold:false,fontScale:100,nameSize:21,noSize:50,logoSize:46,kitchenSize:16,noLabel:'رقم الفاتورة',extraTop:'',extraBottom:''};
@@ -482,11 +491,7 @@ let ME=null,VIEW='pos',ADMTAB='cats';
 let CART=[],ORDER=newOrder(),CURCAT='all',QUERY='';
 function newOrder(){return {type:'سفري',table:'',customer:'',phone:'',discount:'',delivery:'',paid:'',note:''}}
 const isAdmin=()=>ME&&ME.role==='admin';
-// الكاشير: البيع فقط. الفواتير والتقارير والمصاريف والإدارة (ومنها المستخدمين) للمدير فقط
-const ADMIN_VIEWS=['invoices','reports','expenses','admin'];
-const canView=v=>v==='pos'||(!!isAdmin()&&ADMIN_VIEWS.includes(v));
-function meRefresh(){if(!ME)return;const u=S.users.find(x=>x.id===ME.id);if(!u)return;const was=ME.role;ME=u;
-  if(was!==u.role){if(!canView(VIEW))VIEW='pos';if(!modalOpen())renderShell()}}
+const canReport=()=>ME&&(ME.role==='admin'||ME.role==='reports');
 const catOf=id=>S.cats.find(c=>c.id===id);
 const tileBg=c=>`background:linear-gradient(135deg,${c||'#334155'},${c||'#334155'}55)`;
 const pic=(o,fallback='🍽️')=>o&&o.img?`<img src="${o.img}">`:esc(o&&o.emoji||fallback);
@@ -543,6 +548,7 @@ async function renderLogin(){
    <button class="btn gold" style="padding:13px;font-size:17px;margin-top:6px">🔐 تسجيل الدخول</button>
    ${def?`<div class="hint">الدخول الأول: <b>admin</b> / <b>admin123</b> — غيّرها من الإدارة</div>`:''}</form>
    ${true?`<div class="orl"><span>أو</span></div><button class="btn gbtn" onclick="fbLoginScreen()"><svg width="20" height="20" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg> الدخول أو إنشاء حساب بـ Google</button>`:''}
+   <button class="btn instbtn" onclick="installApp()">📲 تثبيت التطبيق على الهاتف</button>
    <div class="lclock" id="lclk"></div><div class="ver">الإصدار ${APP_VER}${DESK.on?' — نسخة سطح المكتب':' — نسخة الويب'}</div></div></div>`;
   $('#lu').focus();tick();
   $('#lf').onsubmit=async e=>{e.preventDefault();const un=$('#lu').value.trim().toLowerCase(),pw=$('#lp').value;
@@ -557,20 +563,22 @@ async function logout(){if(CART.length&&!await confirmBox('توجد أصناف �
 
 /* ---------------- Shell ---------------- */
 function renderShell(){
-  if(!canView(VIEW))VIEW='pos';
-  const nav=[['pos','🧾 البيع']];
-  if(isAdmin())nav.push(['invoices','📋 الفواتير'],['reports','📊 التقارير'],['expenses','👷 العمال والمصاريف'],['admin','⚙️ الإدارة'+(FB.reqs&&FB.reqs.length?` <span class="nbadge">${FB.reqs.length}</span>`:'')]);
+  if(ME.role==='reports'&&!['invoices','reports'].includes(VIEW))VIEW='reports';
+  const nav=[];if(ME.role!=='reports')nav.push(['pos','🧾','البيع']);nav.push(['invoices','📋','الفواتير']);
+  if(canReport())nav.push(['reports','📊','التقارير']);
+  if(isAdmin())nav.push(['expenses','👷','العمال والمصاريف','المصاريف'],['admin','⚙️','الإدارة'+(FB.reqs&&FB.reqs.length?` <span class="nbadge">${FB.reqs.length}</span>`:'')]);
   $('#app').innerHTML=`<header class="top">
    <div class="brand"><div class="lg">${S.settings.logo?`<img src="${S.settings.logo}">`:'🐟'}</div><div><b>${esc(S.settings.name)} <span class="vtag">v${APP_VER}</span></b><small>${esc(S.settings.slogan)}</small></div></div>
-   <nav>${nav.length<2?'':nav.map(n=>`<button class="${VIEW===n[0]?'on':''}" onclick="go('${n[0]}')">${n[1]}</button>`).join('')}</nav>
+   <nav>${nav.map(n=>`<button class="${VIEW===n[0]?'on':''}" onclick="go('${n[0]}')"><i>${n[1]}</i> <span class="nl">${n[2]}</span>${n[3]?`<span class="ns">${n[3]}</span>`:''}</button>`).join('')}</nav>
    ${isAdmin()?`<button class="kbtn ${EDIT?'on':''}" id="edT" onclick="toggleEdit()" title="ترتيب الأصناف والأقسام">✏️</button>`:''}
    ${DESK.on?`<div class="bkst" id="bkst" onclick="if(isAdmin()){ADMTAB='backup';go('admin')}" title="النسخ الاحتياطي التلقائي"></div>`:''}<div class="bkst ${(SYNC.cfg&&SYNC.cfg.token)||FB.linked?'':'hidden'}" id="syst" onclick="if(isAdmin()){ADMTAB='sync';go('admin')}"></div><button class="kbtn ${VK.auto?'on':''}" id="kbT" onclick="vkToggle()" title="الكيبورد على الشاشة">⌨️</button>
    <div class="clock"><b id="clkT"></b><small id="clkD"></small></div>
-   <div class="me"><div class="av">👤</div><div><b>${esc(ME.name)}</b><br><small>${ME.role==='admin'?'مدير':'كاشير'}</small></div><button class="btn sm danger" onclick="logout()">خروج</button></div>
+   <button class="kbtn instbtn" onclick="installApp()" title="تثبيت التطبيق">📲</button>
+   <div class="me"><div class="av">👤</div><div><b>${esc(ME.name)}</b><br><small>${ROLE_NAME[ME.role]||'كاشير'}</small></div><button class="btn sm danger" onclick="logout()">خروج</button></div>
   </header><main id="view"></main>`;
   tick();updBkStatus();updSyncStatus();if(VIEW!=='pos'){EDIT=false;document.body.classList.remove('cartopen')}({pos:renderPOS,invoices:renderInvoices,reports:renderReports,expenses:renderExpenses,admin:renderAdmin})[VIEW]();
 }
-function go(v){VIEW=canView(v)?v:'pos';renderShell()}
+function go(v){VIEW=v;renderShell()}
 
 /* ---------------- POS ---------------- */
 function renderPOS(){
@@ -769,7 +777,7 @@ function printInvoice(inv,mode='customer'){
 let INVF=null,INVLIST=[];
 // مصدر الفواتير: all = كل الحاسبات، local = هذه الحاسبة، أو رقم حاسبة معينة
 let SRC=null;
-const multiSrc=()=>isAdmin()&&(FB.linked||(SYNC.cfg&&SYNC.cfg.token));
+const multiSrc=()=>canReport()&&(FB.linked||(SYNC.cfg&&SYNC.cfg.token));
 const devName=()=>FB.linked?(FB.device||'هذه الحاسبة'):((SYNC.cfg&&SYNC.cfg.device)||'هذه الحاسبة');
 function srcSelect(){if(!multiSrc())return '';if(SRC===null)SRC='all';
   return `<label class="f">الحاسبة<select id="fsrc"><option value="all" ${SRC==='all'?'selected':''}>🖥️ كل الحاسبات</option><option value="local" ${SRC==='local'?'selected':''}>هذه الحاسبة (${esc(devName())})</option>${Object.entries(SYNC.knownDevs||{}).filter(([id])=>id!==SYNC.devId).map(([id,n])=>`<option value="${id}" ${SRC===id?'selected':''}>${esc(n)}</option>`).join('')}</select></label>`}
@@ -782,12 +790,11 @@ async function gatherInvoices(from,to){
   return {list,warn,multi:src!=='local'};
 }
 function renderInvoices(){
-  if(!isAdmin())return go('pos');
   const today=dayKey(new Date());INVF=INVF||{from:today,to:today,no:'',user:''};
   $('#view').innerHTML=`<div class="page"><div class="ph"><h2>📋 سجل الفواتير</h2></div>
    <div class="toolbar"><label class="f">من تاريخ<input type="date" id="f1" value="${INVF.from}"></label><label class="f">إلى تاريخ<input type="date" id="f2" value="${INVF.to}"></label>
     ${srcSelect()}
-    ${isAdmin()?`<label class="f">الكاشير<select id="fu"><option value="">الكل</option>${S.users.map(u=>`<option value="${u.id}" ${INVF.user===u.id?'selected':''}>${esc(u.name)}</option>`).join('')}</select></label>`:''}
+    ${canReport()?`<label class="f">الكاشير<select id="fu"><option value="">الكل</option>${S.users.map(u=>`<option value="${u.id}" ${INVF.user===u.id?'selected':''}>${esc(u.name)}</option>`).join('')}</select></label>`:''}
     <label class="f">بحث برقم الفاتورة<input id="fno" type="text" inputmode="decimal" data-num="1" value="${esc(INVF.no)}" placeholder="مثال: 125"></label>
     <button class="btn gold" onclick="loadInvoices()">🔍 عرض</button><button class="btn" onclick="INVF=null;renderInvoices()">اليوم</button></div>
    <div class="stats" id="invStats"></div><div id="invTbl"></div></div>`;
@@ -796,13 +803,12 @@ function renderInvoices(){
   loadInvoices();
 }
 async function loadInvoices(){
-  if(!isAdmin())return;
   INVF={from:$('#f1').value,to:$('#f2').value,no:$('#fno').value.trim(),user:$('#fu')?$('#fu').value:''};
   $('#invTbl').innerHTML=`<div class="box mut" style="text-align:center;padding:40px">⏳ جاري تحميل الفواتير${multiSrc()&&SRC!=='local'?' من كل الحاسبات':''}...</div>`;
   const g=await gatherInvoices(INVF.from||'0000',INVF.to||'9999');let list=g.list;
   if(!$('#invTbl'))return;
   if(INVF.no){const n=+INVF.no;list=list.filter(i=>i.no===n);if(!g.multi||SRC==='all'){if(!list.some(i=>!i._dev)){const li=await DB.getInv(n);if(li)list.push({...li,_devName:multiSrc()?SYNC.cfg.device:''})}}}
-  if(!isAdmin())list=list.filter(i=>i.user===ME.id);else if(INVF.user&&!INVF.no)list=list.filter(i=>i.user===INVF.user);
+  if(!canReport())list=list.filter(i=>i.user===ME.id);else if(INVF.user&&!INVF.no)list=list.filter(i=>i.user===INVF.user);
   list.sort((a,b)=>b.ts-a.ts);INVLIST=list;
   if(g.warn)toast('⚠️ تعذر جلب فواتير الحاسبات الأخرى: '+g.warn,'err');
   const ok=list.filter(i=>i.status!=='cancelled');const showDev=g.multi;
@@ -827,6 +833,7 @@ async function cancelInv(no){if(!isAdmin())return;if(!await confirmBox(`هل ت�
 /* ---------------- Reports ---------------- */
 let REPF=null;
 function renderReports(){
+  if(!canReport())return go('pos');
   const today=dayKey(new Date());REPF=REPF||{from:today,to:today};
   $('#view').innerHTML=`<div class="page"><div class="ph"><h2>📊 تقارير المبيعات</h2></div>
    <div class="toolbar"><label class="f">من تاريخ<input type="date" id="r1" value="${REPF.from}"></label><label class="f">إلى تاريخ<input type="date" id="r2" value="${REPF.to}"></label>
@@ -1056,7 +1063,7 @@ function admUsers(){
   $('#adm').innerHTML=reqBoxHTML()+`<div class="ph"><h2>المستخدمين (${S.users.length})</h2><button class="btn gold" onclick="editUser()">➕ موظف جديد</button></div>
    <table class="tbl"><thead><tr><th>الاسم</th><th>اسم المستخدم</th><th>الصلاحية</th><th>الحالة</th><th></th></tr></thead><tbody>
    ${S.users.map(u=>`<tr><td><b>${esc(u.name)}</b>${u.id===ME.id?' <span class="tag gd">أنت</span>':''}</td><td dir="ltr" style="text-align:right">${esc(u.username)}</td>
-    <td>${u.role==='admin'?'<span class="tag gd">مدير — كل الصلاحيات</span>':'<span class="tag bl">كاشير — البيع فقط</span>'}</td>
+    <td>${u.role==='admin'?'<span class="tag gd">مدير — كل الصلاحيات</span>':u.role==='reports'?'<span class="tag" style="background:#14b8a622;color:#5eead4">تقارير — التقارير وكل الفواتير (عرض فقط)</span>':'<span class="tag bl">كاشير — بيع وفواتيره فقط</span>'}</td>
     <td>${u.active?'<span class="tag ok">فعال</span>':'<span class="tag no">موقوف</span>'}</td>
     <td><button class="btn sm" onclick="editUser('${u.id}')">✏️ تعديل</button> ${u.id!==ME.id?`<button class="btn sm danger" onclick="delUser('${u.id}')">🗑️</button>`:''}</td></tr>`).join('')}</tbody></table>`}
 function editUser(id){const u=id?{...S.users.find(x=>x.id===id)}:{id:uid(),name:'',username:'',pass:'',role:'cashier',active:true};
@@ -1066,7 +1073,7 @@ function editUser(id){const u=id?{...S.users.find(x=>x.id===id)}:{id:uid(),name:
    <label class="f">كلمة المرور ${id?'<small>(اتركها فارغة لعدم التغيير)</small>':''}<input id="uP" class="pw" dir="ltr" autocomplete="off" spellcheck="false"></label>
    <label class="f">تأكيد كلمة المرور<input id="uP2" class="pw" dir="ltr" autocomplete="off" spellcheck="false"></label>
    <label class="f full">إيميل Google (اختياري — للدخول بحساب Google)<input id="uE" value="${esc(u.email||'')}" dir="ltr" inputmode="email" autocomplete="off" placeholder="name@gmail.com"></label>
-   <label class="f">الصلاحية<select id="uR"><option value="cashier" ${u.role==='cashier'?'selected':''}>كاشير</option><option value="admin" ${u.role==='admin'?'selected':''}>مدير</option></select></label>
+   <label class="f">الصلاحية<select id="uR">${roleOpts(u.role)}</select></label>
    <label class="chk" style="margin-top:22px"><input type="checkbox" id="uA" ${u.active?'checked':''} ${u.id===ME.id?'disabled':''}> الحساب فعال</label></div>
    <div class="mbtns"><button class="btn gold" id="uS">💾 حفظ</button><button class="btn" onclick="closeModal()">إلغاء</button></div>`);
   $('#uS').onclick=async()=>{const name=$('#uN').value.trim(),un=$('#uU').value.trim(),p=$('#uP').value,p2=$('#uP2').value,role=$('#uR').value,act=u.id===ME.id?true:$('#uA').checked;
@@ -1316,7 +1323,7 @@ async function applyRemote(d){
     if(Array.isArray(d.workers))S.workers=d.workers;if(Array.isArray(d.expenses))S.expenses=d.expenses;
     await DB.set('cats',S.cats);await DB.set('items',S.items);await DB.set('users',S.users);await DB.set('settings',S.settings);await DB.set('workers',S.workers);await DB.set('expenses',S.expenses);SYNC.sig=setSig();
   }finally{SYNC.suspend=false}
-  meRefresh();
+  if(ME){const u=S.users.find(x=>x.id===ME.id);if(u)ME=u}
   if(CURCAT!=='all'&&!catOf(CURCAT))CURCAT='all';
   if(!modalOpen()){if(!ME)renderLogin();else if(VIEW==='pos'&&$('#cats')){if(!EDIT){renderCats();renderItems();renderCart()}}else if(VIEW==='admin')renderAdmin();else if(VIEW==='expenses')renderExpenses()}
   if((S.settings.wipeAt||0)>(await DB.get('wipedAt')||0)){await localWipe(S.settings.wipeAt);toast('🧹 تم حذف الفواتير بطلب من المدير','ok')}
@@ -1450,13 +1457,8 @@ const FB_CFG={apiKey:"AIzaSyCMqUwc964UkqFQ3uT92oR0NgFUlR91ytE",authDomain:"abu-s
   storageBucket:"abu-sajjad-pos.firebasestorage.app",messagingSenderId:"1095868709828",appId:"1:1095868709828:web:13ffdca4f5e01f6aac4291"};
 const FB_SDK=localStorage.getItem('fbSdk')||'https://www.gstatic.com/firebasejs/10.12.2/';
 const FB_SHOP='main',FB_COLLS=['cats','items','users','workers','expenses'];
-const FB={api:null,db:null,auth:null,user:null,on:false,linked:false,device:'',owner:'',members:[],admins:[],last:{},unsubs:[],err:'',lastOk:0,pushT:null,renderT:null,busy:false};
+const FB={api:null,db:null,auth:null,user:null,on:false,linked:false,device:'',owner:'',members:[],last:{},unsubs:[],err:'',lastOk:0,pushT:null,renderT:null,busy:false};
 const fbEmail=()=>FB.user&&FB.user.email?FB.user.email.toLowerCase():'';
-// حساب Google المربوط مدير؟ (المالك، أو إيميل مستخدم بصلاحية مدير). الكاشير ما يقرا العمال والمصاريف والفواتير من الحساب
-const fbIsAdmin=()=>!!fbEmail()&&(fbEmail()===FB.owner||(FB.admins||[]).includes(fbEmail()));
-const fbAdminList=()=>[...new Set([FB.owner,...S.users.filter(u=>u.active&&u.role==='admin'&&u.email).map(u=>u.email.toLowerCase())].filter(Boolean))].sort();
-async function fbSyncAdmins(){if(!FB.api||!fbEmail()||fbEmail()!==FB.owner)return;const want=fbAdminList();
-  if(JSON.stringify(want)!==JSON.stringify([...(FB.admins||[])].sort())){await FB.api.updateDoc(shopRef(),{admins:want});FB.admins=want}}
 const fbClean=o=>JSON.parse(JSON.stringify(o));
 const fbErr=e=>{const c=e&&e.code||'';return c.includes('permission-denied')?'هذا الحساب غير مسموح له بالوصول لبيانات المطعم':c.includes('popup-closed')?'تم إغلاق نافذة Google':
   c.includes('unauthorized-domain')?'هذا الموقع غير مضاف بـ Authorized domains في Firebase':c.includes('network')||c.includes('unavailable')?'لا يوجد اتصال بالإنترنت':(e&&e.message)||'خطأ غير معروف'};
@@ -1491,10 +1493,10 @@ async function fbConnect(){
     let mode='pull';
     if(shop===null||shop==='denied'){
       if(!await confirmBox(`لا يوجد حساب مطعم بعد.<br>سيتم إنشاء حساب المطعم بإيميل <b dir="ltr">${esc(em)}</b> كـ <b>مالك</b>، ورفع كل بيانات هذه الحاسبة إليه.`,'إنشاء ورفع'))return fbSignOutQuiet();
-      try{await FB.api.setDoc(shopRef(),{owner:em,members:[em],admins:[em],name:S.settings.name,created:Date.now()});await FB.api.setDoc(dRef('public','info'),{name:S.settings.name,at:Date.now()})}catch(e){throw new Error(shop==='denied'?'هذا الإيميل غير مسموح — اطلب من مالك الحساب إضافته':fbErr(e))}
+      try{await FB.api.setDoc(shopRef(),{owner:em,members:[em],name:S.settings.name,created:Date.now()});await FB.api.setDoc(dRef('public','info'),{name:S.settings.name,at:Date.now()})}catch(e){throw new Error(shop==='denied'?'هذا الإيميل غير مسموح — اطلب من مالك الحساب إضافته':fbErr(e))}
       FB.owner=em;FB.members=[em];mode='push';
     }else{
-      FB.owner=shop.owner;FB.members=shop.members||[];FB.admins=shop.admins||[];
+      FB.owner=shop.owner;FB.members=shop.members||[];
       if(!FB.members.includes(em)){toast('⛔ هذا الإيميل غير مسموح — اطلب من المالك إضافته','err');return fbSignOutQuiet()}
       mode=await new Promise(res=>{modal(`<h3>☁️ حساب المطعم موجود</h3><p style="line-height:1.8">الحساب: <b dir="ltr">${esc(em)}</b><br>ماذا تريد لهذه الحاسبة؟</p>
         <div class="mbtns" style="flex-direction:column"><button class="btn gold" id="fP">⬇️ تحميل بيانات الحساب لهذه الحاسبة (مستحسن)</button><button class="btn" id="fU">⬆️ رفع بيانات هذه الحاسبة واستبدال الحساب</button><button class="btn ghost" id="fC">إلغاء</button></div>`,'sm');
@@ -1517,21 +1519,19 @@ function fbStop(){FB.unsubs.forEach(f=>{try{f()}catch(e){}});FB.unsubs=[];FB.on=
 async function fbStart(){
   if(FB.on||!FB.api||!FB.user)return;
   const api=FB.api;FB.on=true;FB.err='';updSyncStatus();
-  try{const sn=await api.getDoc(shopRef());if(sn.exists()){const d=sn.data();FB.owner=d.owner;FB.members=d.members||[];FB.admins=d.admins||[]}}catch(e){FB.on=false;FB.err=fbErr(e);updSyncStatus();return}
+  try{const sn=await api.getDoc(shopRef());if(sn.exists()){const d=sn.data();FB.owner=d.owner;FB.members=d.members||[]}}catch(e){FB.on=false;FB.err=fbErr(e);updSyncStatus();return}
   if(await DB.get('fbDirty')){await fbPushAll(true,true).catch(()=>{});await DB.set('fbDirty',false)}
   if(await DB.get('fbInvDirty')){await fbPushInvoices(await DB.allInv()).catch(()=>{});await DB.set('fbInvDirty',false)}
   const onErr=e=>{FB.err=fbErr(e);updSyncStatus();logErr('FBSNAP '+(e.code||'')+' '+(e.message||''))};
   FB.usersReady=new Promise(r=>{FB._ur=r});
-  const adm=fbIsAdmin();
-  FB.unsubs.push(api.onSnapshot(shopRef(),sn=>{if(sn.exists()){const d=sn.data();FB.owner=d.owner;FB.members=d.members||[];FB.admins=d.admins||[];refreshSyncTab();
-    if(fbIsAdmin()!==adm){fbStop();fbStart()}}},onErr));
+  FB.unsubs.push(api.onSnapshot(shopRef(),sn=>{if(sn.exists()){const d=sn.data();FB.owner=d.owner;FB.members=d.members||[];refreshSyncTab()}},onErr));
   if(fbEmail()===FB.owner)api.getDoc(dRef('public','info')).then(ps=>{if(!ps.exists())api.setDoc(dRef('public','info'),{name:S.settings.name,at:Date.now()})}).catch(()=>{});
-  if(adm)FB.unsubs.push(api.onSnapshot(cRef('requests'),qs=>{const arr=[];qs.forEach(d=>{const r=d.data();if(r.status==='pending')arr.push({...r,uid:d.id})});arr.sort((a,b)=>a.at-b.at);
+  FB.unsubs.push(api.onSnapshot(cRef('requests'),qs=>{const arr=[];qs.forEach(d=>{const r=d.data();if(r.status==='pending')arr.push({...r,uid:d.id})});arr.sort((a,b)=>a.at-b.at);
     const nw=arr.filter(r=>!(FB.reqs||[]).some(x=>x.uid===r.uid));FB.reqs=arr;
     if(nw.length&&isAdmin()&&FB.reqsInit)toast(`📨 طلب انضمام جديد من ${nw[0].name} (${nw[0].email})`,'ok');FB.reqsInit=true;updReqBadge()},()=>{}));
   FB.unsubs.push(api.onSnapshot(dRef('meta','settings'),sn=>{if(!sn.exists())return;FB.last.settings=JSON.stringify(sn.data());fbApplySettings(sn.data())},onErr));
-  FB_COLLS.filter(n=>adm||['cats','items','users'].includes(n)).forEach(n=>FB.unsubs.push(api.onSnapshot(cRef(n),qs=>{
-    const arr=[],last={};qs.forEach(d=>{const o=d.data();arr.push(o);last[d.id]=JSON.stringify(o)});FB.last[n]=last;fbApplyColl(n,arr).then(()=>{if(n==='users'){if(FB._ur)FB._ur();fbSyncAdmins().catch(e=>logErr('FBADM '+(e.message||e)))}});FB.lastOk=Date.now();FB.err='';updSyncStatus()},onErr)));
+  FB_COLLS.forEach(n=>FB.unsubs.push(api.onSnapshot(cRef(n),qs=>{
+    const arr=[],last={};qs.forEach(d=>{const o=d.data();arr.push(o);last[d.id]=JSON.stringify(o)});FB.last[n]=last;fbApplyColl(n,arr).then(()=>{if(n==='users'&&FB._ur)FB._ur()});FB.lastOk=Date.now();FB.err='';updSyncStatus()},onErr)));
 }
 async function fbApplySettings(d){
   let ch=false;SYNC_SET.forEach(k=>{if(k in d&&JSON.stringify(S.settings[k])!==JSON.stringify(d[k])){S.settings[k]=d[k];ch=true}});
@@ -1544,7 +1544,7 @@ async function fbApplyColl(n,arr){
   if(n==='users'&&!arr.length)return; // لا نمسح المستخدمين أبداً
   if(JSON.stringify(arr)===JSON.stringify(S[n]))return;
   S[n]=arr;SYNC.suspend=true;try{await DB.set(n,arr)}finally{SYNC.suspend=false}
-  if(n==='users')meRefresh();
+  if(n==='users'&&ME){const u=S.users.find(x=>x.id===ME.id);if(u)ME=u}
   if(n==='cats'&&CURCAT!=='all'&&!catOf(CURCAT))CURCAT='all';
   fbRender();
 }
@@ -1560,12 +1560,11 @@ async function fbPushAll(force,quiet){
     if(!force)for(const id of Object.keys(last))if(!ids.has(id))ops.push(['del',n,id])}
   const st={};SYNC_SET.forEach(k=>{if(S.settings[k]!==undefined)st[k]=S.settings[k]});const sj=JSON.stringify(fbClean(st));
   if(force||(FB.last.settings!==undefined&&FB.last.settings!==sj))ops.push(['set','meta','settings',fbClean(st)]);
-  if(!fbIsAdmin()){if(ops.length&&!FB.warnedRO){FB.warnedRO=true;toast('⚠️ حساب Google المربوط بهذا الجهاز مو مدير، فالتعديلات تبقى بهذا الجهاز وما تنرفع للحساب','err')}return}
   for(let i=0;i<ops.length;i+=400){const b=api.writeBatch(FB.db);
     ops.slice(i,i+400).forEach(([t,n,id,o])=>t==='set'?b.set(dRef(n,id),o):b.delete(dRef(n,id)));await b.commit()}
   // المالك: إيميلات المستخدمين الفعالين تنضاف تلقائياً للإيميلات المسموحة
   if(fbEmail()&&fbEmail()===FB.owner){const add=[...new Set(S.users.filter(u=>u.active&&u.email).map(u=>u.email.toLowerCase()))].filter(e=>!FB.members.includes(e));
-    if(add.length)await api.updateDoc(shopRef(),{members:api.arrayUnion(...add)});await fbSyncAdmins()}
+    if(add.length)await api.updateDoc(shopRef(),{members:api.arrayUnion(...add)})}
   FB.lastOk=Date.now();if(!quiet)updSyncStatus();
 }
 // الفواتير: كل فاتورة مستند منفصل
@@ -1592,11 +1591,11 @@ async function fbLoginScreen(){
   try{let u=FB.user;if(!u||!u.email)u=await fbSignIn();if(!u)return;
     const api=FB.api,em=fbEmail();let shop=null;
     try{const sn=await api.getDoc(shopRef());shop=sn.exists()?sn.data():null}catch(e){if(!(e.code||'').includes('permission-denied'))throw e}
-    if(shop&&(shop.members||[]).includes(em)){FB.owner=shop.owner;FB.members=shop.members||[];FB.admins=shop.admins||[];return fbEnter()}
+    if(shop&&(shop.members||[]).includes(em)){FB.owner=shop.owner;FB.members=shop.members||[];return fbEnter()}
     let pub=null;try{const ps=await api.getDoc(dRef('public','info'));pub=ps.exists()?ps.data():null}catch(e){}
     if(!pub&&!shop){ // ماكو حساب مطعم بعد: هذا أول واحد = المالك
       if(await confirmBox(`لا يوجد حساب مطعم بعد.<br>هل أنت <b>مالك المطعم</b>؟ سيتم إنشاء الحساب بإيميل <b dir="ltr">${esc(em)}</b> ورفع بيانات هذه الحاسبة.`,'نعم، أنا المالك')){
-        try{await api.setDoc(shopRef(),{owner:em,members:[em],admins:[em],name:S.settings.name,created:Date.now()});await api.setDoc(dRef('public','info'),{name:S.settings.name,at:Date.now()});
+        try{await api.setDoc(shopRef(),{owner:em,members:[em],name:S.settings.name,created:Date.now()});await api.setDoc(dRef('public','info'),{name:S.settings.name,at:Date.now()});
           FB.owner=em;FB.members=[em];FB.device='الحاسبة الرئيسية';await DB.set('fbLinked',{email:em,device:FB.device,at:Date.now()});FB.linked=true;
           await fbPushAll(true);await fbPushInvoices(await DB.allInv());return fbEnter()}catch(e){/* الحساب موجود: نكمل كطلب انضمام */}
       }else return;
@@ -1648,7 +1647,7 @@ function reqBoxHTML(){const r=FB.reqs||[];if(!FB.linked||!r.length)return '<div 
   return `<div class="box fbbox" id="reqBox" style="margin-bottom:16px"><h3>📨 طلبات إنشاء حساب (${r.length})</h3>${own?'':'<p class="mut" style="font-size:13px">الموافقة تكون من مالك المطعم فقط.</p>'}
    ${r.map(q=>`<div class="prow"><div class="fbuser" style="margin:0;border:0;padding:0;background:none;flex:1;min-width:220px">${q.photo?`<img src="${esc(q.photo)}" referrerpolicy="no-referrer">`:'<div class="wav" style="width:44px;height:44px;background:#4285f4">'+esc([...q.name][0]||'?')+'</div>'}
      <div><b>${esc(q.name)}</b> <small class="mut">— يوزر: <b dir="ltr">${esc(q.username)}</b></small><br><small class="mut" dir="ltr">${esc(q.email)}</small>${q.phone?` <small class="mut" dir="ltr">📞 ${esc(q.phone)}</small>`:''}<br><small class="mut">${dateStr(new Date(q.at))} — ${time12(new Date(q.at))}</small></div></div>
-     ${own?`<select id="rr_${q.uid}" style="width:auto"><option value="cashier">كاشير</option><option value="admin">مدير</option></select><button class="btn sm green" onclick="approveReq('${q.uid}')">✔ موافقة</button><button class="btn sm danger" onclick="rejectReq('${q.uid}')">✖ رفض</button>`:''}</div>`).join('')}</div>`}
+     ${own?`<select id="rr_${q.uid}" style="width:auto">${roleOpts('cashier')}</select><button class="btn sm green" onclick="approveReq('${q.uid}')">✔ موافقة</button><button class="btn sm danger" onclick="rejectReq('${q.uid}')">✖ رفض</button>`:''}</div>`).join('')}</div>`}
 async function approveReq(rid){const q=(FB.reqs||[]).find(x=>x.uid===rid);if(!q)return;
   let un=q.username;if(S.users.some(u=>u.username.toLowerCase()===un)){un=prompt('اسم المستخدم '+un+' مستخدم مسبقاً. اكتب اسم مستخدم آخر:',un+'2');if(!un)return;un=un.trim().toLowerCase();if(S.users.some(u=>u.username.toLowerCase()===un))return toast('اسم المستخدم مستخدم مسبقاً','err')}
   const role=($('#rr_'+rid)||{}).value||'cashier';
@@ -1702,7 +1701,7 @@ function vkRender(){
    `<div class="vk-row">${K('LANG',VK.lang==='ar'?'🌐 English':'🌐 عربي','fn w2')}${K('CLR','مسح الكل','fn w2')}${K(' ','مسافة','sp')}${K('HIDE','✕ إخفاء','fn w2')}</div>`;
 }
 function vkPlace(){if(VK.el)VK.el.classList.toggle('vktop',VK.top);document.body.classList.toggle('kbtop',VK.top)}
-function vkShow(el){if(!vkOK(el)||IS_PHONE())return;VK.t=el;if(el.dataset.im===undefined)el.dataset.im=el.getAttribute('inputmode')||'';el.setAttribute('inputmode','none');if(el.dataset.num===undefined){VK.lang=(el.classList.contains('pw')||['lu','uU','bkDir','syR','syT'].includes(el.id))?'en':'ar';VK.shift=false}vkRender();vkPlace();VK.el.style.display='';document.body.classList.add('kbon');
+function vkShow(el){if(!vkOK(el))return;VK.t=el;if(el.dataset.im===undefined)el.dataset.im=el.getAttribute('inputmode')||'';el.setAttribute('inputmode','none');if(el.dataset.num===undefined){VK.lang=(el.classList.contains('pw')||['lu','uU','bkDir','syR','syT'].includes(el.id))?'en':'ar';VK.shift=false}vkRender();vkPlace();VK.el.style.display='';document.body.classList.add('kbon');
   setTimeout(()=>{if(VK.t){const r=VK.t.getBoundingClientRect(),kh=VK.el.offsetHeight;if(r.bottom>innerHeight-kh-10){const sc=VK.t.closest('.page,.modal,.lines,.cart');if(sc&&sc.scrollHeight>sc.clientHeight)VK.t.scrollIntoView({block:'center'})}}},30)}
 function vkHide(){if(VK.el)VK.el.style.display='none';document.body.classList.remove('kbon');VK.t=null}
 function vkToggle(){VK.auto=!VK.auto;localStorage.setItem('vkAuto',VK.auto?'1':'0');document.querySelectorAll('#kbT').forEach(b=>b.classList.toggle('on',VK.auto));
@@ -1726,7 +1725,7 @@ function vkPress(k){
   if(VK.shift&&VK.lang==='en'){VK.shift=false}
   function ins(t){const s=el.selectionStart??el.value.length,e=el.selectionEnd??s;if(el.maxLength>0&&el.value.length-(e-s)+t.length>el.maxLength)return;el.setRangeText(t,s,e,'end');fire();vkRender()}
 }
-document.addEventListener('focusin',e=>{const t=e.target;if(VK.auto&&!IS_PHONE()&&vkOK(t))vkShow(t);else if(t.dataset&&t.dataset.im!==undefined){if(t.dataset.im)t.setAttribute('inputmode',t.dataset.im);else t.removeAttribute('inputmode')}});
+document.addEventListener('focusin',e=>{const t=e.target;if(VK.auto&&vkOK(t))vkShow(t);else if(t.dataset&&t.dataset.im!==undefined){if(t.dataset.im)t.setAttribute('inputmode',t.dataset.im);else t.removeAttribute('inputmode')}});
 // الإخفاء بعد اكتمال الضغطة حتى لا تتحرك الأزرار تحت إصبع المستخدم
 let vkPtr=false;
 document.addEventListener('pointerdown',e=>{if(!(VK.el&&VK.el.contains(e.target)))vkPtr=true},true);
@@ -1749,6 +1748,17 @@ document.addEventListener('keydown',e=>{
 $('#modalWrap').addEventListener('mousedown',e=>{if(e.target.id==='modalWrap')closeModal()});
 document.addEventListener('contextmenu',e=>{if(!e.target.matches('input,textarea'))e.preventDefault()});
 boot();
+/* ---------------- تطبيق الهاتف (PWA) ---------------- */
+let PWA_EVT=null;const IS_IOS=/iphone|ipad|ipod/i.test(navigator.userAgent),STANDALONE=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+if('serviceWorker' in navigator&&location.protocol==='https:')addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();PWA_EVT=e;document.body.classList.add('caninstall')});
+addEventListener('appinstalled',()=>{PWA_EVT=null;document.body.classList.remove('caninstall');toast('✔ تم تثبيت التطبيق','ok')});
+if(IS_IOS&&!STANDALONE)document.body.classList.add('caninstall','ios');
+async function installApp(){
+  if(PWA_EVT){PWA_EVT.prompt();const r=await PWA_EVT.userChoice;if(r.outcome==='accepted')PWA_EVT=null;return}
+  modal(`<h3>📲 تثبيت التطبيق</h3>${IS_IOS?`<ol style="line-height:2.1;padding-right:20px"><li>اضغط زر المشاركة <b>⬆️</b> أسفل Safari</li><li>اختار <b>إضافة إلى الشاشة الرئيسية</b> (Add to Home Screen)</li><li>اضغط <b>إضافة</b></li></ol>`
+    :`<ol style="line-height:2.1;padding-right:20px"><li>افتح الموقع بمتصفح <b>Chrome</b></li><li>اضغط القائمة <b>⋮</b> فوگ</li><li>اختار <b>تثبيت التطبيق</b> أو <b>Add to Home screen</b></li></ol>`}
+   <div class="mbtns"><button class="btn gold" onclick="closeModal()">تمام</button></div>`,'sm')}
 </script>
 </body>
 </html>
