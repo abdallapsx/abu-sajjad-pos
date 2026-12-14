@@ -1,0 +1,58 @@
+rules_version = '2';
+// قواعد حماية بيانات مطعم أبو سجاد على Firebase (Firestore)
+// - المالك والمدراء: كل شي.
+// - الكاشير (إيميل مسموح بس مو مدير): يقرا الأقسام والأصناف والمستخدمين والإعدادات حتى يبيع، ويرفع فواتيره فقط.
+//   ما يقرا الفواتير والعمال والمصاريف، وما يعدل الأصناف أو المستخدمين.
+// قائمة المدراء (admins) يحدثها البرنامج تلقائياً من جهاز المالك.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null && request.auth.token.email is string; }
+    function me() { return request.auth.token.email.lower(); }
+    function shopPath() { return /databases/$(database)/documents/shops/main; }
+    function shop() { return get(shopPath()).data; }
+    function isOwner() { return signedIn() && exists(shopPath()) && shop().owner == me(); }
+    function isMember() { return signedIn() && exists(shopPath()) && me() in shop().get('members', []); }
+    function isAdmin() { return isOwner() || (isMember() && me() in shop().get('admins', [])); }
+
+    // مستند المطعم: المالك والإيميلات المسموحة والمدراء
+    match /shops/main {
+      allow get: if isMember();
+      allow create: if signedIn()
+        && request.resource.data.owner == me()
+        && request.resource.data.members == [me()];
+      allow update: if isOwner() && request.resource.data.owner == resource.data.owner;
+      allow delete: if false;
+    }
+
+    // اسم المطعم لشاشة طلب الانضمام
+    match /shops/main/public/{doc} {
+      allow read: if signedIn();
+      allow write: if isOwner();
+    }
+
+    // طلبات إنشاء حساب
+    match /shops/main/requests/{uid} {
+      allow get: if signedIn() && (request.auth.uid == uid || isAdmin());
+      allow list: if isAdmin();
+      allow create, update: if (signedIn() && request.auth.uid == uid
+                                && request.resource.data.email == me()
+                                && request.resource.data.status == 'pending')
+                            || isOwner();
+      allow delete: if isOwner();
+    }
+
+    // الأقسام والأصناف والمستخدمين والإعدادات: الكل يقرا، المدير يعدل
+    // العمال والمصاريف: المدير فقط
+    match /shops/main/{coll}/{id} {
+      allow read: if (isMember() && coll in ['cats', 'items', 'users', 'meta'])
+                  || (isAdmin() && coll in ['workers', 'expenses', 'invoices']);
+      allow write: if isAdmin() && coll in ['cats', 'items', 'users', 'meta', 'workers', 'expenses'];
+    }
+
+    // الفواتير: كل جهاز مربوط يرفع فواتيره، والقراءة والحذف للمدير فقط
+    match /shops/main/invoices/{id} {
+      allow create, update: if isMember();
+      allow delete: if isAdmin();
+    }
+  }
+}
