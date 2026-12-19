@@ -1,58 +1,78 @@
 rules_version = '2';
-// قواعد حماية بيانات مطعم أبو سجاد على Firebase (Firestore)
-// - المالك والمدراء: كل شي.
-// - الكاشير (إيميل مسموح بس مو مدير): يقرا الأقسام والأصناف والمستخدمين والإعدادات حتى يبيع، ويرفع فواتيره فقط.
-//   ما يقرا الفواتير والعمال والمصاريف، وما يعدل الأصناف أو المستخدمين.
-// قائمة المدراء (admins) يحدثها البرنامج تلقائياً من جهاز المالك.
+// قواعد حماية بيانات مطعم أبو سجاد على Firebase (Firestore) — تناسب نسخة البرنامج 2.9.4
+//
+// الفكرة:
+// - بس الإيميلات المسموحة (members بمستند المطعم) تقرا وتكتب بيانات المطعم.
+//   أي حساب Google ثاني ما يشوف ولا يعدل شي، حتى لو عنده مفتاح Firebase اللي بالصفحة.
+// - المالك (owner) هو الوحيد اللي يضيف أو يشيل إيميلات، وما أحد يگدر ياخذ ملكية المطعم.
+// - طلب الانضمام: الشخص يكتب طلبه لنفسه فقط وبحالة "قيد المراجعة"، والأعضاء يرفضونه أو يحذفونه بعد الموافقة.
+//
+// الصلاحيات داخل البرنامج (مدير / تقارير / كاشير) يطبقها البرنامج نفسه، لأن البرنامج ما يسجل دور كل إيميل بمكان تقراه القواعد.
+//
+// النشر: Firebase Console ← Firestore Database ← Rules ← الصق هذا الملف ← Publish.
+// احتفظ بنسخة من القواعد القديمة قبل ما تبدلها.
+
 service cloud.firestore {
   match /databases/{database}/documents {
-    function signedIn() { return request.auth != null && request.auth.token.email is string; }
-    function me() { return request.auth.token.email.lower(); }
-    function shopPath() { return /databases/$(database)/documents/shops/main; }
-    function shop() { return get(shopPath()).data; }
-    function isOwner() { return signedIn() && exists(shopPath()) && shop().owner == me(); }
-    function isMember() { return signedIn() && exists(shopPath()) && me() in shop().get('members', []); }
-    function isAdmin() { return isOwner() || (isMember() && me() in shop().get('admins', [])); }
 
-    // مستند المطعم: المالك والإيميلات المسموحة والمدراء
-    match /shops/main {
-      allow get: if isMember();
+    function signedIn() {
+      return request.auth != null
+        && request.auth.token.email is string
+        && request.auth.token.email_verified == true;
+    }
+    function me() { return request.auth.token.email.lower(); }
+    function shopPath(shop) { return /databases/$(database)/documents/shops/$(shop); }
+    function shopExists(shop) { return exists(shopPath(shop)); }
+    function shopData(shop) { return get(shopPath(shop)).data; }
+    function isOwner(shop) { return signedIn() && shopExists(shop) && shopData(shop).owner == me(); }
+    function isMember(shop) {
+      return signedIn() && shopExists(shop)
+        && (shopData(shop).owner == me() || me() in shopData(shop).members);
+    }
+
+    match /shops/{shop} {
+      allow get: if isMember(shop);
+      // أول ربط: الحساب يصير مالك نفسه بس (إذا المطعم مو موجود أصلاً).
       allow create: if signedIn()
         && request.resource.data.owner == me()
         && request.resource.data.members == [me()];
-      allow update: if isOwner() && request.resource.data.owner == resource.data.owner;
+      // المالك بس يعدل قائمة الإيميلات، والملكية ما تتغير، والمالك يبقى بالقائمة.
+      allow update: if isOwner(shop)
+        && request.resource.data.owner == resource.data.owner
+        && resource.data.owner in request.resource.data.members;
       allow delete: if false;
-    }
 
-    // اسم المطعم لشاشة طلب الانضمام
-    match /shops/main/public/{doc} {
-      allow read: if signedIn();
-      allow write: if isOwner();
-    }
+      // اسم المطعم يظهر بشاشة طلب الانضمام قبل ما الشخص يصير عضو.
+      match /public/{doc} {
+        allow read: if signedIn();
+        allow write: if isOwner(shop);
+      }
 
-    // طلبات إنشاء حساب
-    match /shops/main/requests/{uid} {
-      allow get: if signedIn() && (request.auth.uid == uid || isAdmin());
-      allow list: if isAdmin();
-      allow create, update: if (signedIn() && request.auth.uid == uid
-                                && request.resource.data.email == me()
-                                && request.resource.data.status == 'pending')
-                            || isOwner();
-      allow delete: if isOwner();
-    }
+      match /requests/{uid} {
+        allow get: if signedIn() && (request.auth.uid == uid || isMember(shop));
+        allow list: if isMember(shop);
+        // صاحب الطلب: يكتب طلبه بنفسه وبحالة قيد المراجعة وبإيميله الحقيقي.
+        allow create: if signedIn() && request.auth.uid == uid
+          && request.resource.data.uid == uid
+          && request.resource.data.email == me()
+          && request.resource.data.status == 'pending';
+        allow update: if (signedIn() && request.auth.uid == uid
+            && request.resource.data.uid == uid
+            && request.resource.data.email == me()
+            && request.resource.data.status == 'pending')
+          // الأعضاء: رفض الطلب فقط.
+          || (isMember(shop)
+            && request.resource.data.status == 'rejected'
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'reviewedAt']));
+        // بعد الموافقة ينحذف الطلب.
+        allow delete: if isMember(shop);
+      }
 
-    // الأقسام والأصناف والمستخدمين والإعدادات: الكل يقرا، المدير يعدل
-    // العمال والمصاريف: المدير فقط
-    match /shops/main/{coll}/{id} {
-      allow read: if (isMember() && coll in ['cats', 'items', 'users', 'meta'])
-                  || (isAdmin() && coll in ['workers', 'expenses', 'invoices']);
-      allow write: if isAdmin() && coll in ['cats', 'items', 'users', 'meta', 'workers', 'expenses'];
-    }
-
-    // الفواتير: كل جهاز مربوط يرفع فواتيره، والقراءة والحذف للمدير فقط
-    match /shops/main/invoices/{id} {
-      allow create, update: if isMember();
-      allow delete: if isAdmin();
+      // بيانات المطعم: الأقسام، الأصناف، المستخدمين، العمال، المصاريف، الإعدادات، الفواتير.
+      match /{coll}/{id} {
+        allow read, write: if isMember(shop)
+          && coll in ['cats', 'items', 'users', 'workers', 'expenses', 'meta', 'invoices'];
+      }
     }
   }
 }
