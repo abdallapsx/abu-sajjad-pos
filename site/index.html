@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>أبو سجاد للمسكوف</title>
+<meta name="claude:search" content="موقع مطعم عراقي للمسكوف والمشويات والأسماك الحية، فيه قائمة الطعام بالأسعار مقسمة لمطعم المسكوف ومطعم المأكولات، مع بحث وتصفية حسب القسم. تصميم بألوان الكاشي العراقي الفيروزي وخط كوفي، مع معلومات الطلب والتوصيل والموقع وأرقام الاتصال. يشبه صفحة مطعم حديثة بقائمة تفاعلية.">
+<meta name="description" content="أبو سجاد للمسكوف — مسكوف على الحطب، مشويات، أسماك حية، ومطعم مأكولات سريعة. المطيحة قرب مستشفى الفراهيدي. للطلب: 07728224433">
+<meta name="theme-color" content="#0b4f5c">
+<link rel="icon" href="img/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--kashi:#0b4f5c;--kashi2:#0e6473;--deep:#072f37;--lime:#f6efe2;--ink:#1a1612;--ember:#ff6a2b;--gold:#e9b949;--mut:#6d6258;--line:#e6dccb;--card:#fffaf2;color-scheme:light}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--lime);color:var(--ink);font:16.5px/1.7 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Reem Kufi","IBM Plex Sans Arabic",sans-serif;line-height:1.15;margin:0;font-weight:700}
+h2{font-size:clamp(30px,4.2vw,46px)}a{color:inherit}img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px "IBM Plex Sans Arabic",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .18s,background .18s,color .18s}
+.btn:active{transform:scale(.97)}.btn.fire{background:var(--ember);color:#fff}.btn.fire:hover{background:#ff7d45}
+.btn.line{border-color:currentColor;background:transparent}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
+.tile{background-color:var(--kashi);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.08' stroke-width='1.4'%3E%3Cpath d='M36 4l8 24 24 8-24 8-8 24-8-24-24-8 24-8z'/%3E%3Ccircle cx='36' cy='36' r='7'/%3E%3Cpath d='M0 0l14 14M72 0L58 14M0 72l14-14M72 72L58 58'/%3E%3C/g%3E%3C/svg%3E")}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,box-shadow .3s;padding-top:env(safe-area-inset-top)}
+.nav.solid{background:rgba(7,47,55,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 6px 24px #0003}
+.nav .wrap{display:flex;align-items:center;gap:18px;height:68px;color:#fff}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 19px "Reem Kufi",sans-serif;white-space:nowrap}
+.brand img{width:44px;height:44px;border-radius:50%;box-shadow:0 0 0 2px #ffffff30}
+.links{display:flex;gap:4px;margin-inline-start:auto;position:relative}
+.links a{text-decoration:none;padding:8px 14px;border-radius:999px;font-weight:500;opacity:.85;transition:opacity .2s,background .2s}
+.links a:hover,.links a.on{opacity:1;background:#ffffff1a}
+.nav .btn{min-height:42px;padding:0 18px}
+.burger{display:none;margin-inline-start:auto;width:46px;height:46px;border-radius:12px;border:0;background:#ffffff1a;color:#fff;font-size:22px;cursor:pointer}
+@media(max-width:900px){.links,.nav .btn{display:none}.burger{display:block}
+ .links.open{display:flex;position:fixed;top:calc(68px + env(safe-area-inset-top));inset-inline:12px;flex-direction:column;background:var(--deep);border-radius:18px;padding:10px;box-shadow:0 20px 50px #0006;animation:drop .25s ease}
+ .links.open a{padding:14px 16px;font-size:17px}}
+@keyframes drop{from{opacity:0;transform:translateY(-8px)}}
+</style>
+<header class="nav" id="nav"><div class="wrap">
+ <a class="brand" href="#top"><img src="img/logo.webp" alt="شعار أبو سجاد للمسكوف">أبو سجاد للمسكوف</a>
+ <nav class="links" id="links"><a href="#restaurants">مطاعمنا</a><a href="#masgouf">المسكوف</a><a href="#menu">القائمة</a><a href="#order">الطلب والتوصيل</a><a href="#visit">الموقع</a></nav>
+ <a class="btn fire ph1" href="tel:07728224433">اتصل للطلب</a>
+ <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false">☰</button>
+</div></header>
+
+<style>
+.hero{position:relative;color:#fff;min-height:min(100svh,880px);display:flex;align-items:center;padding:calc(110px + env(safe-area-inset-top)) 0 90px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,5vw,70px);align-items:center;width:100%}
+.hero h1{font-size:clamp(46px,7.4vw,96px);line-height:1.02;letter-spacing:-.5px}
+.hero h1 small{display:block;font-size:.42em;color:var(--gold);margin-top:14px;font-weight:600}
+.hero p{font-size:clamp(17px,1.6vw,20px);max-width:520px;opacity:.9;margin:22px 0 30px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.plate{position:relative;aspect-ratio:1;max-width:520px;margin-inline:auto;width:100%}
+.plate::before{content:"";position:absolute;inset:-9%;border-radius:50%;background:radial-gradient(circle,#ff6a2b88 0,#ff6a2b33 38%,transparent 66%);animation:ember 3.2s ease-in-out infinite}
+.plate img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:50%;border:10px solid #ffffff14;box-shadow:0 30px 80px #0008}
+.plate .tag{position:absolute;bottom:8%;inset-inline-start:-4%;background:var(--lime);color:var(--ink);border-radius:18px;padding:12px 18px;box-shadow:0 14px 40px #0006;font-weight:600;line-height:1.4}
+.plate .tag b{display:block;font:700 24px "Reem Kufi";color:var(--kashi)}
+@keyframes ember{0%,100%{opacity:.75;transform:scale(1)}50%{opacity:1;transform:scale(1.04)}}
+.facts{position:absolute;inset:auto 0 0;background:#00000033;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.facts .wrap{display:flex;gap:clamp(16px,4vw,48px);padding-block:14px;font-size:15px;flex-wrap:wrap}
+.facts span{display:flex;align-items:center;gap:8px;opacity:.92}.facts svg{width:18px;height:18px;flex:none}
+@media(max-width:900px){.hero{flex-direction:column;padding-bottom:0}.facts{position:relative;margin-top:40px;width:100%}.facts .wrap{flex-direction:column;align-items:center;gap:6px}.hero .wrap{grid-template-columns:1fr;text-align:center}.hero p{margin-inline:auto}.hero .cta{justify-content:center}.plate{max-width:340px;order:-1}.facts .wrap{justify-content:center}}
+</style>
+<section class="hero tile" id="top">
+ <div class="wrap">
+  <div>
+   <h1><span class="sName">أبو سجاد للمسكوف</span><small class="sSlogan">مسكوف • مشويات • أسماك حية</small></h1>
+   <p>سمك الشبوط والسمتي يتشوّى على نار الحطب مثل ما يتشوّى على شط دجلة. ويمّه مطعم مأكولات فيه الكرسبي والريزو والشاورما والبيتزا، تختار منه سفري أو توصيل أو صالة.</p>
+   <div class="cta"><a class="btn fire" href="#menu">شوف القائمة والأسعار</a><a class="btn line ph1" href="tel:07728224433">07728224433</a></div>
+  </div>
+  <div class="plate"><img src="img/i_mwlg6q5he85nli0.webp" alt="سمك مسكوف مشوي على الحطب مع ليمون" fetchpriority="high"><div class="tag" id="heroTag"><b>10,000 د.ع</b>كيلو المسكوف السمتي</div></div>
+ </div>
+ <div class="facts"><div class="wrap">
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span class="sAddr">المطيحة — قرب مستشفى الفراهيدي</span></span>
+  <span class="hrs" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="sHours"></span></span>
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><span class="sPhones">07728224433 — 07828224433</span></span>
+  <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>سفري • توصيل • صالة</span>
+ </div></div>
+</section>
+
+<style>
+.sec{padding:clamp(64px,9vw,110px) 0}
+.sec-h{display:flex;align-items:end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.sec-h p{margin:10px 0 0;color:var(--mut);max-width:560px}
+.rest{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.rcard{position:relative;border-radius:28px;overflow:hidden;min-height:420px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:28px;text-decoration:none;isolation:isolate}
+.rcard .bg{position:absolute;inset:0;z-index:-2;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:3px}
+.rcard .bg img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.8,.2,1)}
+.rcard::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,var(--shade) 30%,transparent 85%)}
+.rcard:hover .bg img{transform:scale(1.05)}
+.rcard.e{--shade:#072f37f2}.rcard.w{--shade:#5a1f06f0}
+.rcard h3{font-size:clamp(28px,3.4vw,38px)}.rcard p{margin:8px 0 16px;opacity:.9;max-width:440px}
+.rcard .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}.rcard .chips span{background:#ffffff22;border-radius:999px;padding:4px 12px;font-size:14px}
+.rcard .go{align-self:flex-start;background:#fff;color:var(--ink);border-radius:999px;padding:10px 20px;font-weight:600}
+@media(max-width:800px){.rest{grid-template-columns:1fr}.rcard{min-height:360px}}
+</style>
+<section class="sec" id="restaurants"><div class="wrap">
+ <div class="sec-h"><div><h2>مطعمين بمكان واحد</h2><p>مطبخ للمسكوف والأكلات العراقية، ومطبخ ثاني للأكلات السريعة. تطلب من الاثنين بنفس الطلب.</p></div></div>
+ <div class="rest">
+  <a class="rcard e" href="#menu" data-go="east"><div class="bg"><img src="img/i_mwlg6q5he85nli0.webp" alt="" loading="lazy"><img src="img/i_mwlg6q5h1unwxi5.webp" alt="" loading="lazy"><img src="img/i_mwlg6q5h8mb4mi6.webp" alt="" loading="lazy"><img src="img/i_mwlg6q5h1unwxi5.webp" alt="" loading="lazy" style="transform:scaleX(-1)"></div>
+   <h3>مطعم المسكوف</h3><p>المسكوف على الحطب، الأسماك الحية بالكيلو، الدجاج المشوي، المندي، التمن والمرق والدولمة.</p>
+   <div class="chips"><span>مسكوف</span><span>أسماك حية</span><span>دجاج مشوي</span><span>مندي</span><span>تمن ومرق</span></div><span class="go">قائمة مطعم المسكوف</span></a>
+  <a class="rcard w" href="#menu" data-go="west"><div class="bg"><img src="img/i_mwlg6q5hrowdfi7.webp" alt="" loading="lazy"><img src="img/i_mwlg6q5h7918yi28.webp" alt="" loading="lazy"><img src="img/i_mwlg6q5hffjyxi9.webp" alt="" loading="lazy"><img src="img/c_mwlg6q5hc5a85c6.webp" alt="" loading="lazy"></div>
+   <h3>مطعم المأكولات</h3><p>الكرسبي، الريزو، السندويچات، شاورما اللحم، الصاج والبيتزا بثلاث أحجام.</p>
+   <div class="chips"><span>كرسبي</span><span>ريزو</span><span>زنجر</span><span>شاورما</span><span>صاج</span><span>بيتزا</span></div><span class="go">قائمة مطعم المأكولات</span></a>
+ </div>
+</div></section>
+
+<style>
+.masg{background:var(--deep);color:#fff}
+.masg .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,70px);align-items:center}
+.masg p{opacity:.85}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start;background:#ffffff0d;border-radius:20px;padding:18px}
+.steps li::before{content:counter(s);width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font:700 22px "Reem Kufi";background:var(--ember);color:#fff}
+.steps b{display:block;font-size:18px;margin-bottom:2px}.steps span{opacity:.8;font-size:15.5px}
+.steps li:nth-child(n+2)::before{background:transparent;border:2px solid var(--ember);color:var(--ember)}
+@media(max-width:900px){.masg .wrap{grid-template-columns:1fr}}
+</style>
+<section class="sec masg" id="masgouf"><div class="wrap">
+ <div><h2>شلون نسوّي المسكوف</h2><p>المسكوف يتشوّى على نار الحطب ببطء، والسمكة مفتوحة ومعلّكة جنب النار، حتى تستوي من جوّه وتبقى طرية.</p><a class="btn fire" href="#menu" data-go="east" style="margin-top:12px">اطلب مسكوف</a></div>
+ <ol class="steps">
+  <li><div><b>تختار سمكتك</b><span>السمك حي بالحوض، تختاره بنفسك ويتوزن گدامك.</span></div></li>
+  <li><div><b>تنفتح وتتملّح</b><span>تنفتح السمكة من ظهرها وتتنظف وتتتبّل بالملح والكركم.</span></div></li>
+  <li><div><b>تتشوّى على الحطب</b><span>تتعلّك جنب نار الحطب لحد ما يتحمّر جلدها وتستوي على مهل.</span></div></li>
+  <li><div><b>توصلك حارة</b><span>تنقدّم ويا الخبز والطماطة والبصل والطرشي والعمبة.</span></div></li>
+ </ol>
+</div></section>
+
+<style>
+.menu-bar{position:sticky;top:calc(68px + env(safe-area-inset-top));z-index:20;background:var(--lime);padding:12px 0;margin-bottom:22px;border-bottom:1px solid var(--line)}
+.seg{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px;position:relative}
+.seg button{position:relative;z-index:1;border:0;background:none;min-height:44px;padding:0 18px;border-radius:999px;font:600 15.5px "IBM Plex Sans Arabic";cursor:pointer;color:var(--mut);transition:color .25s;white-space:nowrap}
+.seg button.on{color:#fff}.seg i{position:absolute;z-index:0;top:4px;bottom:4px;border-radius:999px;background:var(--kashi);transition:all .35s cubic-bezier(.3,.9,.3,1)}
+.mrow{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.search{flex:1 1 220px;max-width:360px;margin-inline-start:auto;position:relative}
+.search input{width:100%;min-height:46px;border-radius:999px;border:1px solid var(--line);background:#fff;padding:0 44px 0 16px;font:16px "IBM Plex Sans Arabic";color:var(--ink)}
+.search svg{position:absolute;inset-inline-start:14px;top:50%;translate:0 -50%;width:19px;opacity:.5}
+.cats{display:flex;gap:8px;overflow-x:auto;padding:12px 0 2px;scrollbar-width:none;scroll-behavior:smooth}.cats::-webkit-scrollbar{display:none}
+.cats button{flex:none;min-height:40px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:0 16px;font:500 15px "IBM Plex Sans Arabic";cursor:pointer;color:var(--ink);transition:.2s}
+.cats button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cgroup{margin-bottom:36px}.cgroup h3{font-size:26px;margin-bottom:14px;display:flex;align-items:baseline;gap:10px}.cgroup h3 small{font:500 14px "IBM Plex Sans Arabic";color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.it{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;view-transition-name:var(--vt)}
+.it .ph{aspect-ratio:4/3;background:var(--kashi2);overflow:hidden;position:relative}
+.it .ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.it:hover .ph img{transform:scale(1.06)}
+.it .ph.nop{display:grid;place-items:center;color:#fff;font:700 30px "Reem Kufi";text-align:center;padding:16px;line-height:1.2}
+.it .ph.nop.w{background-color:#8a3510}
+.it .b{padding:12px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.it h4{margin:0;font-size:17px;font-weight:600;line-height:1.4}
+.it .p{margin-top:auto;font:700 20px "Reem Kufi";color:var(--kashi)}.it .p small{font:500 13px "IBM Plex Sans Arabic";color:var(--mut)}
+.wt{position:absolute;top:10px;inset-inline-start:10px;background:var(--gold);color:var(--ink);font-size:13px;font-weight:600;border-radius:999px;padding:2px 10px}
+.empty{padding:50px;text-align:center;color:var(--mut)}
+.note{font-size:13.5px;color:var(--mut);margin-top:8px}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.it h4{font-size:15px}.it .p{font-size:17px}.it .b{padding:10px 12px 12px}.seg{display:flex;width:100%}.seg button{flex:1;padding:0 6px;font-size:14px}.search{max-width:none}.it .ph.nop{font-size:22px}}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.28s}
+</style>
+<section class="sec" id="menu"><div class="wrap">
+ <div class="sec-h" style="margin-bottom:6px"><div><h2>القائمة والأسعار</h2><p>كل الأسعار بالدينار العراقي. اختار المطعم أو القسم، أو ابحث عن الأكلة باسمها.</p></div></div>
+ <div class="menu-bar"><div class="mrow">
+  <div class="seg" id="seg" role="tablist"><i></i><button data-g="" class="on">الكل</button><button data-g="east">مطعم المسكوف</button><button data-g="west">مطعم المأكولات</button></div>
+  <label class="search"><input id="q" type="search" placeholder="ابحث: زنجر، بيتزا، مسكوف..." aria-label="بحث بالقائمة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></label>
+ </div><div class="cats" id="cats"></div></div>
+ <div id="list"></div>
+ <p class="note">الأسعار ممكن تتغير حسب السوق. السعر النهائي يطلع بالوصل عند الكاشير.</p>
+</div></section>
+
+<style>
+.order{background:var(--ember);color:#fff}
+.order .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.order h2{grid-column:1/-1;margin-bottom:8px}
+.ob{background:#ffffff1f;border-radius:24px;padding:26px}
+.ob svg{width:40px;height:40px;margin-bottom:12px}
+.ob h3{font-size:24px;margin-bottom:6px}.ob p{margin:0;opacity:.92}
+.ob a{color:#fff;font-weight:700}
+@media(max-width:900px){.order .wrap{grid-template-columns:1fr}}
+</style>
+<section class="sec order" id="order"><div class="wrap">
+ <h2>سفري، توصيل، أو صالة</h2>
+ <div class="ob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 8h12l-1 12H7z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><h3>سفري</h3><p>اتصل وطلبك يتجهّز، وتعال استلمه جاهز من المطعم.</p></div>
+ <div class="ob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg><h3>توصيل</h3><p>انطينا العنوان والرقم، ويوصلك الطلب للبيت. اتصل على <a class="ph1 sPh1" href="tel:07728224433">07728224433</a></p></div>
+ <div class="ob"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11h16M6 11V7a6 6 0 0 1 12 0v4M5 11l1 9h12l1-9"/></svg><h3>صالة</h3><p>اگعد بالمطعم واطلب من المطعمين، والأكل يوصلك حار للطاولة.</p></div>
+</div></section>
+
+<style>
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.vc{background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(22px,3vw,36px)}
+.vc h3{font-size:26px;margin-bottom:14px}
+.row{display:flex;gap:14px;align-items:center;padding:14px 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}.row svg{width:24px;height:24px;flex:none;color:var(--kashi)}
+.row b{display:block}.row span{color:var(--mut);font-size:15px}
+.row a.num{font:700 22px "Reem Kufi";color:var(--ink);text-decoration:none;direction:ltr;display:inline-block}
+.map{border-radius:28px;overflow:hidden;min-height:340px;position:relative;display:flex;align-items:flex-end;padding:24px;color:#fff;text-decoration:none}
+.map .pin{position:absolute;top:42%;left:50%;translate:-50% -100%;width:54px;height:54px;border-radius:50% 50% 50% 0;rotate:-45deg;background:var(--ember);box-shadow:0 10px 30px #0006;animation:bob 2.4s ease-in-out infinite}
+.map .pin::after{content:"";position:absolute;inset:16px;border-radius:50%;background:#fff}
+@keyframes bob{50%{translate:-50% -112%}}
+.map .go{background:#fff;color:var(--ink);border-radius:999px;padding:12px 22px;font-weight:600;position:relative}
+@media(max-width:900px){.visit .wrap{grid-template-columns:1fr}}
+</style>
+<section class="sec visit" id="visit"><div class="wrap">
+ <div class="vc"><h3>زورونا أو اتصلوا بينا</h3>
+  <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>العنوان</b><span class="sAddr">المطيحة — قرب مستشفى الفراهيدي</span></div></div>
+  <div class="row hrs" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>أوقات الدوام</b><span class="sHours"></span></div></div>
+  <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><b>للطلب والتوصيل</b><a class="num ph1" href="tel:07728224433">0772 822 4433</a></div></div>
+  <div class="row r2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><b>رقم ثاني</b><a class="num ph2" href="tel:07828224433">0782 822 4433</a></div></div>
+  <div class="row"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg><div><b>واتساب</b><a class="wa" href="https://wa.me/9647728224433" target="_blank" rel="noopener">راسلنا على واتساب</a></div></div>
+ </div>
+ <a class="map tile" id="mapA" href="https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%89+%D8%A7%D9%84%D9%81%D8%B1%D8%A7%D9%87%D9%8A%D8%AF%D9%8A+%D8%A7%D9%84%D9%85%D8%B7%D9%8A%D8%AD%D8%A9" target="_blank" rel="noopener"><span class="pin"></span><span class="go">افتح الموقع بخرائط Google</span></a>
+</div></section>
+
+<style>
+footer{background:var(--deep);color:#ffffffc0;padding:40px 0 calc(40px + env(safe-area-inset-bottom));font-size:15px}
+footer .wrap{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+footer .brand{color:#fff}
+.dock{display:none}
+@media(max-width:700px){footer{padding-bottom:calc(100px + env(safe-area-inset-bottom))}
+ .dock{display:flex;position:fixed;inset:auto 12px calc(12px + env(safe-area-inset-bottom));z-index:60;background:var(--deep);border-radius:20px;padding:6px;gap:6px;box-shadow:0 14px 40px #0007;transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+ .dock.show{transform:none}.dock a{flex:1;min-height:50px;border-radius:15px;display:flex;align-items:center;justify-content:center;gap:6px;color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+ .dock a.fire{background:var(--ember)}.dock a.wa{background:#1f9d55}.dock svg{width:20px;height:20px}}
+</style>
+<footer><div class="wrap"><a class="brand" href="#top"><img src="img/logo.webp" alt="">أبو سجاد للمسكوف</a><span><span class="sAddr">المطيحة — قرب مستشفى الفراهيدي</span> • <span class="sPh1">07728224433</span></span></div></footer>
+<div class="dock" id="dock"><a class="fire ph1" href="tel:07728224433"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>اتصل</a><a class="wa" href="https://wa.me/9647728224433" target="_blank" rel="noopener">واتساب</a><a href="#menu">القائمة</a></div>
+
+<script>
+{
+let D={"cats": [{"id": "mwlg6q5hyadslc0", "name": "سمك مسكوف", "g": "east", "img": ""}, {"id": "mwlg6q5hxosn8c1", "name": "أسماك حية", "g": "east", "img": ""}, {"id": "mwlg6q5hdvokyc2", "name": "دجاج مشوي", "g": "east", "img": ""}, {"id": "mandi", "name": "مندي وتمن ومرق", "g": "east", "img": ""}, {"id": "mwlg6q5hvlwcdc3", "name": "الكرسبي", "g": "west", "img": "img/c_mwlg6q5hvlwcdc3.webp"}, {"id": "mwlg6q5hefacic4", "name": "ريزو", "g": "west", "img": "img/c_mwlg6q5hefacic4.webp"}, {"id": "mwlg6q5hxafh5c5", "name": "السندويجات", "g": "west", "img": "img/c_mwlg6q5hxafh5c5.webp"}, {"id": "mwlg6q5hc5a85c6", "name": "شاورما اللحم", "g": "west", "img": "img/c_mwlg6q5hc5a85c6.webp"}, {"id": "mwlg6q5h7gcqbc7", "name": "الصاج", "g": "west", "img": "img/c_mwlg6q5h7gcqbc7.webp"}, {"id": "mwlg6q5h7tfw6c8", "name": "البيتزا", "g": "west", "img": "img/c_mwlg6q5h7tfw6c8.webp"}, {"id": "mwlg6q5huhtlcc9", "name": "مقبلات وسلطات", "g": "both", "img": ""}, {"id": "mwlg6q5hud1pfc10", "name": "مشروبات", "g": "both", "img": ""}], "items": [{"c": "mwlg6q5hyadslc0", "n": "سمك مسكوف سمتي", "p": 10000, "w": true, "img": "img/i_mwlg6q5he85nli0.webp"}, {"c": "mwlg6q5hdvokyc2", "n": "دجاجة مشوية كاملة", "p": 16000, "w": false, "img": "img/i_mwlg6q5h1unwxi5.webp"}, {"c": "mwlg6q5hdvokyc2", "n": "نص دجاجة مشوية", "p": 8000, "w": false, "img": "img/i_mwlg6q5h8mb4mi6.webp"}, {"c": "mwlg6q5hvlwcdc3", "n": "وجبة كرسبي 5 قطع", "p": 7000, "w": false, "img": "img/i_mwlg6q5hrowdfi7.webp"}, {"c": "mwlg6q5hvlwcdc3", "n": "وجبة كرسبي 3 قطع", "p": 5000, "w": false, "img": "img/i_mwlg6q5hwhwfci8.webp"}, {"c": "mwlg6q5hefacic4", "n": "ريزو لحم", "p": 5000, "w": false, "img": "img/i_mwlg6q5hffjyxi9.webp"}, {"c": "mwlg6q5hefacic4", "n": "ريزو دجاج", "p": 3000, "w": false, "img": "img/i_mwlg6q5hytbyui10.webp"}, {"c": "mwlg6q5hefacic4", "n": "ريزو سبايسي", "p": 3000, "w": false, "img": "img/i_mwlg6q5hunmi8i11.webp"}, {"c": "mwlg6q5hefacic4", "n": "ريزو مكسيكي", "p": 4000, "w": false, "img": "img/i_mwlg6q5h2os6li12.webp"}, {"c": "mwlg6q5hxafh5c5", "n": "زنجر", "p": 3000, "w": false, "img": "img/i_mwlg6q5hyktpfi13.webp"}, {"c": "mwlg6q5hxafh5c5", "n": "فاهيتا", "p": 3000, "w": false, "img": "img/i_mwlg6q5h5xnfxi14.webp"}, {"c": "mwlg6q5hxafh5c5", "n": "فلافل", "p": 1000, "w": false, "img": "img/i_mwlg6q5hkdxwfi15.webp"}, {"c": "mwlg6q5hxafh5c5", "n": "سمبوسة", "p": 1000, "w": false, "img": "img/i_mwlg6q5hwzgs0i16.webp"}, {"c": "mwlg6q5hxafh5c5", "n": "بركر لحم", "p": 2000, "w": false, "img": "img/i_mwlg6q5hdamz8i17.webp"}, {"c": "mwlg6q5hxafh5c5", "n": "بركر دجاج", "p": 2000, "w": false, "img": "img/i_mwlg6q5hd7sqfi18.webp"}, {"c": "mwlg6q5hc5a85c6", "n": "كيلو شاورما لحم", "p": 30000, "w": false, "img": "img/i_mwlg6q5hsdzl4i19.webp"}, {"c": "mwlg6q5hc5a85c6", "n": "نصف كيلو شاورما لحم", "p": 15000, "w": false, "img": "img/i_mwlg6q5h83ujzi20.webp"}, {"c": "mwlg6q5hc5a85c6", "n": "ربع كيلو شاورما لحم", "p": 7500, "w": false, "img": "img/i_mwlg6q5hp2nywi21.webp"}, {"c": "mwlg6q5hc5a85c6", "n": "سندويج شاورما لحم", "p": 2000, "w": false, "img": "img/i_mwlg6q5heg1fti22.webp"}, {"c": "mwlg6q5h7gcqbc7", "n": "صاج لحم", "p": 3000, "w": false, "img": "img/i_mwlg6q5hfd98bi23.webp"}, {"c": "mwlg6q5h7gcqbc7", "n": "صاج زنجر", "p": 3000, "w": false, "img": "img/i_mwlg6q5hqa09zi24.webp"}, {"c": "mwlg6q5h7gcqbc7", "n": "صاج فلافل", "p": 2000, "w": false, "img": "img/i_mwlg6q5haruexi25.webp"}, {"c": "mwlg6q5h7gcqbc7", "n": "وجبة صاج لحم", "p": 5000, "w": false, "img": "img/i_mwlg6q5hjlev7i26.webp"}, {"c": "mwlg6q5h7gcqbc7", "n": "وجبة صاج زنجر", "p": 5000, "w": false, "img": "img/i_mwlg6q5h8ye5xi27.webp"}, {"c": "mwlg6q5h7tfw6c8", "n": "بيتزا لحم كبير", "p": 10000, "w": false, "img": "img/i_mwlg6q5h7918yi28.webp"}, {"c": "mwlg6q5h7tfw6c8", "n": "بيتزا لحم وسط", "p": 5000, "w": false, "img": "img/i_mwlg6q5hmgi8qi29.webp"}, {"c": "mwlg6q5h7tfw6c8", "n": "بيتزا لحم صغير", "p": 3000, "w": false, "img": "img/i_mwlg6q5hfxd5li30.webp"}, {"c": "mwlg6q5h7tfw6c8", "n": "بيتزا دجاج كبير", "p": 10000, "w": false, "img": "img/i_mwlg6q5ha8a57i31.webp"}, {"c": "mwlg6q5h7tfw6c8", "n": "بيتزا دجاج وسط", "p": 5000, "w": false, "img": "img/i_mwlg6q5hicyo2i32.webp"}, {"c": "mwlg6q5h7tfw6c8", "n": "بيتزا دجاج صغير", "p": 3000, "w": false, "img": "img/i_mwlg6q5hv2whzi33.webp"}, {"c": "mwlg6q5h7tfw6c8", "n": "بيتزا خضار كبير", "p": 10000, "w": false, "img": "img/i_mwlg6q5hy5x4ci34.webp"}, {"c": "mwlg6q5h7tfw6c8", "n": "بيتزا خضار وسط", "p": 5000, "w": false, "img": "img/i_mwlg6q5hnyp1hi35.webp"}, {"c": "mwlg6q5h7tfw6c8", "n": "بيتزا خضار صغير", "p": 3000, "w": false, "img": "img/i_mwlg6q5he95j6i36.webp"}, {"c": "mwlg6q5huhtlcc9", "n": "سلطة خضراء", "p": 2000, "w": false, "img": ""}, {"c": "mwlg6q5huhtlcc9", "n": "حمص", "p": 2500, "w": false, "img": ""}, {"c": "mwlg6q5huhtlcc9", "n": "طرشي وعمبة", "p": 1000, "w": false, "img": ""}, {"c": "mwlg6q5huhtlcc9", "n": "خبز", "p": 500, "w": false, "img": ""}, {"c": "mwlg6q5huhtlcc9", "n": "فنكر", "p": 2000, "w": false, "img": "img/i_mwlg6q5hmq6t1i41.webp"}, {"c": "mwlg6q5hud1pfc10", "n": "ماء", "p": 250, "w": false, "img": "img/i_mwlg6q5hrghffi42.webp"}, {"c": "mwlg6q5hud1pfc10", "n": "بيبسي", "p": 750, "w": false, "img": "img/i_mwlg6q5hbynvbi43.webp"}, {"c": "mwlg6q5hud1pfc10", "n": "لبن / شنينة", "p": 1000, "w": false, "img": "img/i_mwlg6q5h8783ai44.webp"}, {"c": "mwlg6q5hud1pfc10", "n": "عصير", "p": 2500, "w": false, "img": "img/i_mwlg6q5hsxinui45.webp"}, {"c": "mwlg6q5hud1pfc10", "n": "شاي", "p": 500, "w": false, "img": ""}, {"c": "mwlg6q5hxosn8c1", "n": "سمك سمتي حي", "p": 6000, "w": true, "img": ""}, {"c": "mandi", "n": "مندي دجاج كاملة", "p": 15000, "w": false, "img": ""}, {"c": "mandi", "n": "مندي دجاج نص", "p": 10000, "w": false, "img": ""}, {"c": "mandi", "n": "نفر دجاج مندي", "p": 5000, "w": false, "img": ""}, {"c": "mandi", "n": "صينية تمن ومرق", "p": 5000, "w": false, "img": ""}, {"c": "mandi", "n": "نفر تمن ومرق", "p": 3000, "w": false, "img": ""}, {"c": "mandi", "n": "مرق", "p": 1000, "w": false, "img": ""}, {"c": "mandi", "n": "كيلو دولمة", "p": 10000, "w": false, "img": ""}]};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>Number(n).toLocaleString('en-US');
+let catById={};const idx=()=>{catById=Object.fromEntries(D.cats.map(c=>[c.id,c]))};idx();
+let G='',C='',Q='';
+const $=s=>document.querySelector(s);
+const inG=c=>!G||c.g===G||c.g==='both';
+function vt(fn){if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.startViewTransition(fn);else fn()}
+function drawCats(){const cs=D.cats.filter(inG).filter(c=>D.items.some(i=>i.c===c.id));
+ $('#cats').innerHTML=`<button data-c="" class="${C?'':'on'}">كل الأقسام</button>`+cs.map(c=>`<button data-c="${c.id}" class="${C===c.id?'on':''}">${esc(c.name)}</button>`).join('')}
+function card(i){const c=catById[i.c]||{},img=i.img||'';
+ return `<article class="it">${img?`<div class="ph"><img src="${img}" alt="${esc(i.n)}" loading="lazy">${i.w?'<span class="wt">بالكيلو</span>':''}</div>`:`<div class="ph nop ${c.g==='west'?'w':''} tile">${esc(i.n)}${i.w?'<span class="wt">بالكيلو</span>':''}</div>`}
+  <div class="b"><h4>${esc(i.n)}</h4><div class="p">${fmt(i.p)} <small>د.ع${i.w?' / كيلو':''}</small></div></div></article>`}
+function drawList(){const q=Q.trim();
+ const its=D.items.filter(i=>{const c=catById[i.c];return c&&inG(c)&&(!C||i.c===C)&&(!q||i.n.includes(q)||c.name.includes(q))});
+ if(!its.length){$('#list').innerHTML=`<div class="empty">ما لگينا أكلة بهذا الاسم. جرّب كلمة ثانية، أو امسح البحث.</div>`;return}
+ const order=D.cats.map(c=>c.id).filter(id=>its.some(i=>i.c===id));
+ $('#list').innerHTML=order.map(id=>{const c=catById[id],l=its.filter(i=>i.c===id);return `<div class="cgroup"><h3>${esc(c.name)} <small>${l.length} ${l.length>2&&l.length<11?'أصناف':'صنف'}</small></h3><div class="grid">${l.map(card).join('')}</div></div>`}).join('')}
+function segInd(){const b=$('#seg button.on'),i=$('#seg i'),s=$('#seg');if(!b)return;const r=b.getBoundingClientRect(),p=s.getBoundingClientRect();i.style.width=r.width+'px';i.style.right=(p.right-r.right)+'px'}
+function setG(g,scroll){G=g;C='';document.querySelectorAll('#seg button').forEach(b=>b.classList.toggle('on',b.dataset.g===g));segInd();vt(()=>{drawCats();drawList()});
+ if(scroll)$('#menu').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+$('#seg').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setG(b.dataset.g)});
+$('#cats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;C=b.dataset.c;document.querySelectorAll('#cats button').forEach(x=>x.classList.toggle('on',x===b));b.scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'});vt(drawList);
+ const top=$('#list').getBoundingClientRect().top;if(top<0||top>innerHeight*.6)window.scrollTo({top:scrollY+top-($('.menu-bar').offsetHeight+80),behavior:'smooth'})});
+let qt;$('#q').addEventListener('input',e=>{clearTimeout(qt);qt=setTimeout(()=>{Q=e.target.value;drawList()},120)});
+document.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();setG(a.dataset.go,true)}));
+const nav=$('#nav'),dock=$('#dock'),burger=$('#burger'),links=$('#links');
+burger.addEventListener('click',()=>{const o=links.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.textContent=o?'✕':'☰'});
+links.addEventListener('click',e=>{if(e.target.closest('a')){links.classList.remove('open');burger.textContent='☰';burger.setAttribute('aria-expanded','false')}});
+const onScroll=()=>{nav.classList.toggle('solid',scrollY>40);dock.classList.toggle('show',scrollY>innerHeight*.6)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+const secs=['restaurants','masgouf','menu','order','visit'].map(id=>document.getElementById(id));
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)document.querySelectorAll('.links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>io.observe(s));
+addEventListener('resize',segInd);
+/* ---- البيانات الحيّة من برنامج الكاشير (Firebase) ---- */
+const FS='https://firestore.googleapis.com/v1/projects/abu-sajjad-pos/databases/(default)/documents/shops/main/',KEY='AIzaSyCMqUwc964UkqFQ3uT92oR0NgFUlR91ytE';
+const val=v=>v==null?null:'stringValue'in v?v.stringValue:'integerValue'in v?+v.integerValue:'doubleValue'in v?v.doubleValue:'booleanValue'in v?v.booleanValue:'arrayValue'in v?(v.arrayValue.values||[]).map(val):'mapValue'in v?obj(v.mapValue.fields||{}):null;
+const obj=f=>Object.fromEntries(Object.entries(f||{}).map(([k,v])=>[k,val(v)]));
+async function list(coll){const out=[];let tok='';do{const r=await fetch(`${FS}${coll}?pageSize=300&key=${KEY}${tok?'&pageToken='+encodeURIComponent(tok):''}`);if(!r.ok)throw new Error(r.status);const j=await r.json();(j.documents||[]).forEach(d=>out.push(obj(d.fields)));tok=j.nextPageToken||''}while(tok);return out}
+function autoGrp(n){n=String(n||'');if(/مشروب|عصير|مقبلات|سلط|حلو|مشترك|ماء|مياه|شاي|قهوة/.test(n))return 'both';if(/كرسب|ريزو|سندو|ساندو|شاورم|صاج|بيتز|برجر|بركر|زنجر|فلافل|غربي|بطاط|باستا|معكرون|ستيك|نقانق|هوت/.test(n))return 'west';if(/مسكوف|سمك|أسماك|اسماك|مشوي|مشويات|مندي|تمن|رز|مرق|دولم|كباب|تكة|تكه|قوزي|شرقي|ثريد|باج|شورب|كبة|كبه|معلاق|قيم/.test(n))return 'east';return 'both'}
+function build(cats,items){const cs=cats.filter(c=>c&&c.id&&c.name).sort((a,b)=>(a.order??0)-(b.order??0)).map(c=>({id:c.id,name:c.name,g:c.group||autoGrp(c.name),img:c.img||''}));
+  const ids=new Set(cs.map(c=>c.id));
+  const its=items.filter(i=>i&&i.name&&i.active!==false&&ids.has(i.cat)).sort((a,b)=>(a.order??0)-(b.order??0)).map(i=>({c:i.cat,n:i.name,p:+i.price||0,w:!!(i.byWeight||i.weightList),img:i.img||''}));
+  return its.length?{cats:cs,items:its}:null}
+const tel=p=>String(p||'').replace(/[^\d+]/g,'');
+const sp=p=>{const d=tel(p);return d.length===11?d.replace(/(\d{4})(\d{3})(\d{4})/,'$1 $2 $3'):p};
+function setAll(sel,fn){document.querySelectorAll(sel).forEach(fn)}
+function applyS(s){if(!s)return;
+  if(s.name){setAll('.sName',e=>e.textContent=s.name);document.title=s.name}
+  if(s.slogan)setAll('.sSlogan',e=>e.textContent=s.slogan);
+  if(s.address)setAll('.sAddr',e=>e.textContent=s.address);
+  const ph=String(s.phone||'').split(/\s*[-–—،,\/]\s*|\s{2,}/).map(x=>x.trim()).filter(x=>tel(x).length>=7);
+  if(ph[0]){setAll('.ph1',a=>a.href='tel:'+tel(ph[0]));setAll('.btn.line.ph1,.sPh1',e=>e.textContent=ph[0]);setAll('a.num.ph1',e=>e.textContent=sp(ph[0]));setAll('.sPhones',e=>e.textContent=ph.join(' — '))}
+  setAll('.r2',e=>e.hidden=!ph[1]);if(ph[1]){setAll('.ph2',a=>{a.href='tel:'+tel(ph[1]);a.textContent=sp(ph[1])})}
+  const w=tel(s.wa||ph[0]);if(w){const n=w.startsWith('0')?'964'+w.slice(1):w.replace(/^\+/,'');setAll('a.wa',a=>a.href='https://wa.me/'+n)}
+  if(s.map&&/^https:\/\//.test(s.map))$('#mapA').href=s.map;
+  setAll('.hrs',e=>e.hidden=!s.hours);if(s.hours)setAll('.sHours',e=>e.textContent=s.hours)}
+function heroPrice(){const m=D.items.find(i=>/مسكوف/.test(i.n)&&i.w)||D.items.find(i=>/مسكوف/.test(i.n));if(m)$('#heroTag').innerHTML=`<b>${fmt(m.p)} د.ع</b>${m.w?'كيلو ':''}${esc(m.n.replace(/^سمك /,''))}`}
+function render(){idx();drawCats();drawList();segInd();heroPrice()}
+const CK='absMenu1';let cache=null;try{cache=JSON.parse(localStorage.getItem(CK)||'null')}catch(_){}
+if(cache&&cache.D){D=cache.D;applyS(cache.S)}
+render();document.fonts&&document.fonts.ready.then(segInd);
+if(!cache||Date.now()-cache.t>5*60e3){Promise.all([list('cats'),list('items'),
+  fetch(`${FS}meta/settings?key=${KEY}&`+['name','slogan','phone','address','hours','wa','map'].map(f=>'mask.fieldPaths='+f).join('&')).then(r=>r.ok?r.json():null).then(j=>j&&obj(j.fields)).catch(()=>null)])
+ .then(([c,i,st])=>{const nd=build(c,i);if(!nd)return;const same=JSON.stringify(nd)===JSON.stringify(D);D=nd;applyS(st);if(!same)vt(render);else heroPrice();
+   try{localStorage.setItem(CK,JSON.stringify({t:Date.now(),D,S:st}))}catch(_){}})
+ .catch(()=>{})}
+}
+</script>
+</body>
+</html>

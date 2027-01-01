@@ -1,5 +1,5 @@
 // أبو سجاد للمسكوف — Service Worker: يخلي التطبيق يفتح حتى بدون إنترنت
-const CACHE = 'abusajjad-v2.9.7';
+const CACHE = 'abusajjad-v2.9.8';
 const CORE = ['./', 'index.html', 'manifest.json', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png', 'apple-touch-icon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
@@ -16,6 +16,7 @@ self.addEventListener('fetch', e => {
     return;
   }
   if (url.origin !== location.origin) return; // Google/Firestore: بدون تدخل
+  if (url.pathname.includes('/site/')) return; // موقع المطعم: بدون تدخل
   // ملفات الموقع: من الإنترنت أولاً (حتى التحديثات توصل)، وإذا ماكو نت من الكاش
   e.respondWith(fetch(req).then(res => {
     if (res.ok) { const cp = res.clone(); caches.open(CACHE).then(c => c.put(req, cp)); }
